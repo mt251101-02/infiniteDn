@@ -1,0 +1,6 @@
+{
+  "name": "무한의 던전 (The Infinite Dungeon)",
+  "description": "절차적 생성 방, 턴제 전투, 영구적인 죽음을 특징으로 하는 터미널 스타일의 로그라이크 게임 엔진입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
